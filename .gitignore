@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Configuration
+.env
+.venv
+.python-version
+*/logs
+*.pyc
+*.log
+.vscode
+.python-version
+
+__pycache__
+.vscode/
+.idea/
+.DS_Store
+
+# Data / Caches
+*.sqlite3
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# Project specific
+*.pem
+*.key
+.test_turn_id

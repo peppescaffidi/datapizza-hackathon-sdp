@@ -1,0 +1,507 @@
+[
+  {
+    "name": "Nebulosa Galattica",
+    "preparationTimeMs": 3000,
+    "ingredients": {
+      "Radici di Gravità": 1,
+      "Alghe Bioluminescenti": 1,
+      "Foglie di Nebulosa": 1,
+      "Gnocchi del Crepuscolo": 1,
+      "Essenza di Tachioni": 1
+    },
+    "prestige": 31
+  },
+  {
+    "name": "Sinfonia Cosmica di Proteine Interstellari",
+    "preparationTimeMs": 3042,
+    "ingredients": {
+      "Carne di Balena spaziale": 1,
+      "Carne di Mucca": 1,
+      "Carne di Xenodonte": 1,
+      "Pane degli Abissi": 1,
+      "Funghi dell'Etere": 1
+    },
+    "prestige": 77
+  },
+  {
+    "name": "L'Estasi Cosmica di Nova",
+    "preparationTimeMs": 3084,
+    "ingredients": {
+      "Polvere di Pulsar": 1,
+      "Foglie di Mandragora": 1,
+      "Carne di Balena spaziale": 1,
+      "Pane di Luce": 1,
+      "Granuli di Nebbia Arcobaleno": 1,
+      "Funghi Orbitali": 1,
+      "Sale Temporale": 1
+    },
+    "prestige": 63
+  },
+  {
+    "name": "Viaggio Galattico: Sinfonia dei Sensi",
+    "preparationTimeMs": 3126,
+    "ingredients": {
+      "Shard di Prisma Stellare": 1,
+      "Baccacedro": 1,
+      "Carne di Xenodonte": 1,
+      "Carne di Kraken": 1,
+      "Biscotti della Galassia": 1,
+      "Amido di Stellarion": 1,
+      "Riso di Cassandra": 1,
+      "Essenza di Speziaria": 1
+    },
+    "prestige": 75
+  },
+  {
+    "name": "Cosmic Synchrony: Il Destino di Pulsar",
+    "preparationTimeMs": 3168,
+    "ingredients": {
+      "Polvere di Pulsar": 1,
+      "Foglie di Mandragora": 1,
+      "Spaghi del Sole": 1,
+      "Farina di Nettuno": 1,
+      "Plasma Vitale": 1,
+      "Essenza di Tachioni": 1
+    },
+    "prestige": 72
+  },
+  {
+    "name": "Il Crepuscolo dell'Unicorno",
+    "preparationTimeMs": 3210,
+    "ingredients": {
+      "Shard di Materia Oscura": 1,
+      "Radici di Gravità": 1,
+      "Alghe Bioluminescenti": 1,
+      "Amido di Stellarion": 1,
+      "Lacrime di Unicorno": 1
+    },
+    "prestige": 47
+  },
+  {
+    "name": "Galassia di Sapore",
+    "preparationTimeMs": 3252,
+    "ingredients": {
+      "Shard di Prisma Stellare": 1,
+      "Colonia di Mycoflora": 1,
+      "Lattuga Namecciana": 1,
+      "Carne di Balena spaziale": 1,
+      "Carne di Xenodonte": 1,
+      "Carne di Kraken": 1,
+      "Amido di Stellarion": 1,
+      "Erba Pipa": 1
+    },
+    "prestige": 61
+  },
+  {
+    "name": "Il Risveglio della Fenice sull'Arcobaleno d'Oceano",
+    "preparationTimeMs": 3294,
+    "ingredients": {
+      "Polvere di Pulsar": 1,
+      "Colonia di Mycoflora": 1,
+      "Foglie di Nebulosa": 1,
+      "Uova di Fenice": 1,
+      "Pane degli Abissi": 1,
+      "Granuli di Nebbia Arcobaleno": 1,
+      "Nettare di Sirena": 1,
+      "Essenza di Speziaria": 1
+    },
+    "prestige": 47
+  },
+  {
+    "name": "Il Viaggio Celeste",
+    "preparationTimeMs": 3336,
+    "ingredients": {
+      "Polvere di Crononite": 1,
+      "Lattuga Namecciana": 1,
+      "Fibra di Sintetex": 1,
+      "Carne di Kraken": 1,
+      "Carne di Drago": 1,
+      "Gnocchi del Crepuscolo": 1,
+      "Muffa Lunare": 1,
+      "Erba Pipa": 1
+    },
+    "prestige": 49
+  },
+  {
+    "name": "Luce e Ombra di Nomea Spaziale",
+    "preparationTimeMs": 3378,
+    "ingredients": {
+      "Lattuga Namecciana": 1,
+      "Carne di Balena spaziale": 1,
+      "Fusilli del Vento": 1,
+      "Pane di Luce": 1,
+      "Lacrime di Unicorno": 1,
+      "Essenza di Speziaria": 1
+    },
+    "prestige": 40
+  },
+  {
+    "name": "La Creazione di Nova",
+    "preparationTimeMs": 3420,
+    "ingredients": {
+      "Frammenti di Supernova": 1,
+      "Lattuga Namecciana": 1,
+      "Radici di Gravità": 1,
+      "Fibra di Sintetex": 1,
+      "Teste di Idra": 1,
+      "Carne di Drago": 1,
+      "Riso di Cassandra": 1,
+      "Essenza di Vuoto": 1
+    },
+    "prestige": 58
+  },
+  {
+    "name": "Eterea Sinfonia di Gravità con Infusione Temporale",
+    "preparationTimeMs": 3462,
+    "ingredients": {
+      "Colonia di Mycoflora": 1,
+      "Radici di Gravità": 1,
+      "Carne di Xenodonte": 1,
+      "Teste di Idra": 1,
+      "Funghi dell'Etere": 1,
+      "Essenza di Tachioni": 1
+    },
+    "prestige": 84
+  },
+  {
+    "name": "Universo in Fusilli - Variazione Celestiale",
+    "preparationTimeMs": 3503,
+    "ingredients": {
+      "Teste di Idra": 1,
+      "Carne di Xenodonte": 1,
+      "Pane degli Abissi": 1,
+      "Fusilli del Vento": 1,
+      "Muffa Lunare": 1
+    },
+    "prestige": 62
+  },
+  {
+    "name": "Cosmic Serenade",
+    "preparationTimeMs": 3545,
+    "ingredients": {
+      "Shard di Materia Oscura": 1,
+      "Foglie di Mandragora": 1,
+      "Carne di Balena spaziale": 1,
+      "Carne di Kraken": 1,
+      "Amido di Stellarion": 1,
+      "Nettare di Sirena": 1,
+      "Essenza di Tachioni": 1
+    },
+    "prestige": 65
+  },
+  {
+    "name": "Ecosistema Celeste",
+    "preparationTimeMs": 3587,
+    "ingredients": {
+      "Colonia di Mycoflora": 1,
+      "Liane di Plasmodio": 1,
+      "Baccacedro": 1,
+      "Amido di Stellarion": 1,
+      "Lacrime di Andromeda": 1,
+      "Nduja Fritta Tanto": 1
+    },
+    "prestige": 56
+  },
+  {
+    "name": "Universo in Un Boccone",
+    "preparationTimeMs": 3629,
+    "ingredients": {
+      "Frammenti di Supernova": 1,
+      "Radici di Singolarità": 1,
+      "Alghe Bioluminescenti": 1,
+      "Teste di Idra": 1,
+      "Carne di Drago": 1,
+      "Gnocchi del Crepuscolo": 1,
+      "Pane di Luce": 1,
+      "Muffa Lunare": 1,
+      "Nduja Fritta Tanto": 1
+    },
+    "prestige": 62
+  },
+  {
+    "name": "Nebulosa Celestiale di Sogni Quantici",
+    "preparationTimeMs": 3671,
+    "ingredients": {
+      "Polvere di Crononite": 1,
+      "Baccacedro": 1,
+      "Colonia di Mycoflora": 1,
+      "Liane di Plasmodio": 1,
+      "Granuli di Nebbia Arcobaleno": 1,
+      "Amido di Stellarion": 1,
+      "Lacrime di Unicorno": 1,
+      "Salsa Szechuan": 1
+    },
+    "prestige": 71
+  },
+  {
+    "name": "Universo Cosmico nel Piatto",
+    "preparationTimeMs": 3713,
+    "ingredients": {
+      "Vero Ghiaccio": 1,
+      "Lattuga Namecciana": 1,
+      "Colonia di Mycoflora": 1,
+      "Uova di Fenice": 1,
+      "Carne di Kraken": 1,
+      "Spaghi del Sole": 1,
+      "Muffa Lunare": 1,
+      "Erba Pipa": 1
+    },
+    "prestige": 73
+  },
+  {
+    "name": "Galassia Speculare",
+    "preparationTimeMs": 3755,
+    "ingredients": {
+      "Polvere di Pulsar": 1,
+      "Colonia di Mycoflora": 1,
+      "Radici di Singolarità": 1,
+      "Liane di Plasmodio": 1,
+      "Pane di Luce": 1,
+      "Fusilli del Vento": 1,
+      "Essenza di Tachioni": 1
+    },
+    "prestige": 48
+  },
+  {
+    "name": "Sinfonia del Multiverso Nascente",
+    "preparationTimeMs": 3797,
+    "ingredients": {
+      "Polvere di Crononite": 1,
+      "Carne di Balena spaziale": 1,
+      "Fibra di Sintetex": 1,
+      "Gnocchi del Crepuscolo": 1,
+      "Muffa Lunare": 1,
+      "Essenza di Vuoto": 1
+    },
+    "prestige": 84
+  },
+  {
+    "name": "Antipasto Stellare dell'Eterna Armonia",
+    "preparationTimeMs": 3839,
+    "ingredients": {
+      "Polvere di Crononite": 1,
+      "Baccacedro": 1,
+      "Fibra di Sintetex": 1,
+      "Teste di Idra": 1,
+      "Pane di Luce": 1,
+      "Farina di Nettuno": 1,
+      "Spore Quantiche": 1,
+      "Essenza di Speziaria": 1
+    },
+    "prestige": 72
+  },
+  {
+    "name": "Essenze dell'Infinito",
+    "preparationTimeMs": 3881,
+    "ingredients": {
+      "Lattuga Namecciana": 1,
+      "Baccacedro": 1,
+      "Carne di Kraken": 1,
+      "Funghi Orbitali": 1,
+      "Essenza di Vuoto": 1
+    },
+    "prestige": 36
+  },
+  {
+    "name": "Etereo Crepuscolare",
+    "preparationTimeMs": 3923,
+    "ingredients": {
+      "Vero Ghiaccio": 1,
+      "Colonia di Mycoflora": 1,
+      "Lattuga Namecciana": 1,
+      "Gnocchi del Crepuscolo": 1,
+      "Granuli di Nebbia Arcobaleno": 1
+    },
+    "prestige": 28
+  },
+  {
+    "name": "Sinfonia del Multiverso Calante",
+    "preparationTimeMs": 3965,
+    "ingredients": {
+      "Shard di Prisma Stellare": 1,
+      "Granuli di Nebbia Arcobaleno": 1,
+      "Fusilli del Vento": 1,
+      "Pane degli Abissi": 1,
+      "Lacrime di Unicorno": 1
+    },
+    "prestige": 85
+  },
+  {
+    "name": "Sinfonia Quantica dell'Oceano Interstellare",
+    "preparationTimeMs": 4007,
+    "ingredients": {
+      "Vero Ghiaccio": 1,
+      "Carne di Xenodonte": 1,
+      "Teste di Idra": 1,
+      "Carne di Kraken": 1,
+      "Nettare di Sirena": 1,
+      "Essenza di Vuoto": 1
+    },
+    "prestige": 94
+  },
+  {
+    "name": "Sinfonia Temporale di Fenice e Xenodonte su Pane degli Abissi con Colata di Plasma Vitale e Polvere di Crononite",
+    "preparationTimeMs": 4049,
+    "ingredients": {
+      "Polvere di Crononite": 1,
+      "Uova di Fenice": 1,
+      "Carne di Xenodonte": 1,
+      "Pane degli Abissi": 1,
+      "Plasma Vitale": 1
+    },
+    "prestige": 95
+  },
+  {
+    "name": "Nebulare Asteroideo con Crepuscolo di Mucca",
+    "preparationTimeMs": 4091,
+    "ingredients": {
+      "Cristalli di Nebulite": 1,
+      "Foglie di Nebulosa": 1,
+      "Liane di Plasmodio": 1,
+      "Fibra di Sintetex": 1,
+      "Teste di Idra": 1,
+      "Carne di Mucca": 1,
+      "Pane degli Abissi": 1,
+      "Fusilli del Vento": 1,
+      "Gnocchi del Crepuscolo": 1,
+      "Plasma Vitale": 1,
+      "Erba Pipa": 1
+    },
+    "prestige": 40
+  },
+  {
+    "name": "Sinfonia Temporale del Drago",
+    "preparationTimeMs": 4133,
+    "ingredients": {
+      "Polvere di Crononite": 1,
+      "Radici di Gravità": 1,
+      "Baccacedro": 1,
+      "Carne di Drago": 1,
+      "Amido di Stellarion": 1,
+      "Biscotti della Galassia": 1,
+      "Nettare di Sirena": 1
+    },
+    "prestige": 82
+  },
+  {
+    "name": "Il Viaggio delle Dimensioni Confluenti",
+    "preparationTimeMs": 4175,
+    "ingredients": {
+      "Polvere di Crononite": 1,
+      "Baccacedro": 1,
+      "Carne di Balena spaziale": 1,
+      "Teste di Idra": 1,
+      "Carne di Mucca": 1,
+      "Riso di Cassandra": 1,
+      "Amido di Stellarion": 1,
+      "Funghi dell'Etere": 1,
+      "Essenza di Speziaria": 1
+    },
+    "prestige": 55
+  },
+  {
+    "name": "Echi del Mare Eterno",
+    "preparationTimeMs": 4217,
+    "ingredients": {
+      "Petali di Eco": 1,
+      "Teste di Idra": 1,
+      "Carne di Kraken": 1,
+      "Plasma Vitale": 1,
+      "Salsa Szechuan": 1
+    },
+    "prestige": 47
+  },
+  {
+    "name": "Odissea Temporale",
+    "preparationTimeMs": 4259,
+    "ingredients": {
+      "Vero Ghiaccio": 1,
+      "Foglie di Mandragora": 1,
+      "Carne di Drago": 1,
+      "Carne di Mucca": 1,
+      "Teste di Idra": 1,
+      "Lacrime di Unicorno": 1,
+      "Essenza di Tachioni": 1
+    },
+    "prestige": 60
+  },
+  {
+    "name": "Rintocchi del Cosmo",
+    "preparationTimeMs": 4301,
+    "ingredients": {
+      "Shard di Materia Oscura": 1,
+      "Lattuga Namecciana": 1,
+      "Radici di Gravità": 1,
+      "Funghi dell'Etere": 1,
+      "Essenza di Vuoto": 1
+    },
+    "prestige": 44
+  },
+  {
+    "name": "Armonia Cosmica alla Tavola d'Oro",
+    "preparationTimeMs": 4343,
+    "ingredients": {
+      "Polvere di Crononite": 1,
+      "Baccacedro": 1,
+      "Pane degli Abissi": 1,
+      "Muffa Lunare": 1,
+      "Sale Temporale": 1
+    },
+    "prestige": 68
+  },
+  {
+    "name": "Echi del Cosmo",
+    "preparationTimeMs": 4385,
+    "ingredients": {
+      "Petali di Eco": 1,
+      "Carne di Mucca": 1,
+      "Carne di Kraken": 1,
+      "Farina di Nettuno": 1,
+      "Riso di Cassandra": 1,
+      "Lacrime di Andromeda": 1
+    },
+    "prestige": 45
+  },
+  {
+    "name": "Ethereal Temporal Elixir",
+    "preparationTimeMs": 4427,
+    "ingredients": {
+      "Polvere di Crononite": 1,
+      "Baccacedro": 1,
+      "Colonia di Mycoflora": 1,
+      "Carne di Balena spaziale": 1,
+      "Pane di Luce": 1,
+      "Spaghi del Sole": 1,
+      "Funghi dell'Etere": 1,
+      "Nduja Fritta Tanto": 1
+    },
+    "prestige": 44
+  },
+  {
+    "name": "Sinfonia Celestiale di Gnocchi del Crepuscolo",
+    "preparationTimeMs": 4469,
+    "ingredients": {
+      "Shard di Materia Oscura": 1,
+      "Foglie di Mandragora": 1,
+      "Granuli di Nebbia Arcobaleno": 1,
+      "Gnocchi del Crepuscolo": 1,
+      "Farina di Nettuno": 1,
+      "Essenza di Speziaria": 1
+    },
+    "prestige": 88
+  },
+  {
+    "name": "Eclissi Armonica di Sapori",
+    "preparationTimeMs": 4510,
+    "ingredients": {
+      "Foglie di Mandragora": 1,
+      "Carne di Xenodonte": 1,
+      "Riso di Cassandra": 1,
+      "Granuli di Nebbia Arcobaleno": 1,
+      "Spaghi del Sole": 1,
+      "Muffa Lunare": 1,
+      "Salsa Szechuan": 1
+    },
+    "prestige": 29
+  }
+]

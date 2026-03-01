@@ -1,0 +1,25 @@
+[
+  {
+    "comment": "Restaurant 7 - Turno 7",
+    "restaurantId": 7,
+    "data": {
+      "id": "7",
+      "name": "Siesta dopo pizza",
+      "balance": 5676,
+      "inventory": {},
+      "reputation": 100,
+      "isOpen": true,
+      "kitchen": [],
+      "menu": {
+        "items": [
+          {"name": "Nebulosa Galattica", "price": 45},
+          {"name": "Sinfonia Cosmica di Proteine Interstellari", "price": 45},
+          {"name": "Il Crepuscolo dell'Unicorno", "price": 45},
+          {"name": "Universo in Fusilli - Variazione Celestiale", "price": 45},
+          {"name": "Essenze dell'Infinito", "price": 45}
+        ]
+      },
+      "receivedMessages": []
+    }
+  }
+]

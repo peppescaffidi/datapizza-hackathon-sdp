@@ -1,0 +1,4 @@
+aiohttp==3.13.3
+datapizza-ai==0.0.9
+datapizza-ai-clients-openai-like==0.0.9
+python-dotenv==1.2.1
